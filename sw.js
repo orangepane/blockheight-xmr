@@ -2,7 +2,7 @@
    cross-origin (monerod node, price APIs) always goes to the network. */
 "use strict";
 
-var VERSION = "blockheight-xmr-v5";
+var VERSION = "blockheight-xmr-v6";
 
 var ASSETS = [
 	"./",
@@ -17,7 +17,8 @@ var ASSETS = [
 	"./fonts/red-hat-mono-500.woff2",
 	"./fonts/red-hat-mono-600.woff2",
 	"./fonts/red-hat-mono-700.woff2",
-	"./img/monero-symbol-480.png",
+	"./img/icon.svg",
+	"./img/mark.svg",
 	"./img/icon-16.png",
 	"./img/icon-32.png",
 	"./img/icon-48.png",
