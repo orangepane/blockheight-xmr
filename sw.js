@@ -2,7 +2,7 @@
    cross-origin (monerod node, price APIs) always goes to the network. */
 "use strict";
 
-var VERSION = "monerowatch-v4";
+var VERSION = "blockheight-xmr-v5";
 
 var ASSETS = [
 	"./",
@@ -54,7 +54,8 @@ self.addEventListener("activate", function (e) {
 				return Promise.all(
 					keys
 						.filter(function (k) {
-							return k !== VERSION;
+							// sister apps share this origin: only clear our own, old name included
+							return k !== VERSION && /^(blockheight-xmr|monerowatch)-/.test(k);
 						})
 						.map(function (k) {
 							return caches.delete(k);

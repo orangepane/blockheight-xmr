@@ -1,4 +1,4 @@
-/* MoneroWatch — design system
+/* Blockheight XMR — design system
    Fonts: Red Hat Mono (SIL OFL 1.1), self-hosted. */
 
 @font-face {
@@ -640,6 +640,15 @@ button {
 	.st-node,
 	.st-src {
 		display: none;
+	}
+}
+
+/* the longest name still has to fit one line on the smallest phones */
+@media (max-width: 385px) {
+	.wordmark {
+		font-size: 0.95rem;
+		letter-spacing: 0.05em;
+		white-space: nowrap;
 	}
 }
 

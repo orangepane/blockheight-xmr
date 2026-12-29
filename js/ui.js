@@ -591,7 +591,7 @@ window.MW = window.MW || {};
 			}
 			if (isMixedContent(url)) {
 				err.textContent =
-					"this page is https, so the browser blocks http nodes. use an https node, or run MoneroWatch locally to reach this one.";
+					"this page is https, so the browser blocks http nodes. use an https node, or run Blockheight XMR locally to reach this one.";
 				input.focus();
 				return;
 			}

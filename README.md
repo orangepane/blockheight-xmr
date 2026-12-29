@@ -1,14 +1,14 @@
-# MoneroWatch
+# Blockheight XMR
 
-A live Monero network display that runs entirely in the browser. No backend, no trackers, no third-party scripts.
+A live Monero network display that leads with the block height and runs entirely in the browser. No backend, no trackers, no third-party scripts. Formerly MoneroWatch.
 
-![MoneroWatch on desktop — block height, XMR price, piconero per dollar, and network hashrate](img/screenshots/desktop.png)
+![Blockheight XMR on desktop — block height, XMR price, piconero per dollar, and network hashrate](img/screenshots/desktop.png)
 
 <p align="center">
-  <img src="img/screenshots/mobile.png" alt="MoneroWatch on mobile — the same live Monero stats in a single-column layout" width="320">
+  <img src="img/screenshots/mobile.png" alt="Blockheight XMR on mobile — the same live Monero stats in a single-column layout" width="320">
 </p>
 
-**[Open MoneroWatch →](https://orangepane.github.io/monerowatch/)** — or clone it and run it yourself (see [Run](#run)).
+**[Open Blockheight XMR →](https://orangepane.github.io/blockheight-xmr/)** — or clone it and run it yourself (see [Run](#run)).
 
 ## What it shows
 
@@ -49,7 +49,7 @@ Then set the node URL in settings, e.g. `http://192.168.1.10:18081`.
 
 Two browser rules to know:
 
-- **A plain-`http` node needs a plain-`http` page.** Browsers block `http` requests from an `https` page (mixed content), so a node at `http://192.168.1.10:18081` or `http://127.0.0.1:18081` **will not work on the hosted version** — the request fails silently and the widgets just stop updating. Run MoneroWatch locally for that, or give your node a TLS certificate and use an `https` URL. The default public node is `https`, so the hosted version works out of the box.
+- **A plain-`http` node needs a plain-`http` page.** Browsers block `http` requests from an `https` page (mixed content), so a node at `http://192.168.1.10:18081` or `http://127.0.0.1:18081` **will not work on the hosted version** — the request fails silently and the widgets just stop updating. Run Blockheight XMR locally for that, or give your node a TLS certificate and use an `https` URL. The default public node is `https`, so the hosted version works out of the box.
 - **The origin must match exactly** in `--rpc-access-control-origins` — scheme, host, and port. Use `https://orangepane.github.io` for the hosted version, `http://localhost:8000` for a local one.
 
 ## A note on the tx pool
@@ -60,5 +60,5 @@ The Monero symbol is from the getmonero.org press kit. Fonts are Red Hat Mono (S
 
 ## Sister projects
 
-- [BitcoinWatch](https://orangepane.github.io/bitcoinwatch/): the same display for bitcoin. Block height, price, sats per dollar, mempool, hashrate, halving countdown.
+- [Blockheight](https://orangepane.github.io/blockheight/): the same display for bitcoin. Block height, price, sats per dollar, mempool, hashrate, halving countdown.
 - [btc-ticker](https://orangepane.github.io/btc-ticker/): the same idea, simpler: a live BTC price in 6 currencies on one static page. Same rules: no backend, no trackers, nothing but the numbers.

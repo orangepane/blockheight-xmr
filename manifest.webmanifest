@@ -1,6 +1,6 @@
 {
-	"name": "MoneroWatch",
-	"short_name": "MoneroWatch",
+	"name": "Blockheight XMR",
+	"short_name": "Blockheight XMR",
 	"description": "A live Monero network display — no trackers, no third-party scripts.",
 	"id": "./",
 	"start_url": "./",

@@ -3,6 +3,7 @@ window.MW = window.MW || {};
 (function (MW) {
 	"use strict";
 
+	// the app was called MoneroWatch; the keys keep that name so saved boards survive
 	var LS_CONFIG = "monerowatch.config.v1";
 	var LS_NODE = "monerowatch.nodeUrl.v1";
 	var LS_VALUES = "monerowatch.values.v1";
